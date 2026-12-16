@@ -7,7 +7,7 @@
 
 <title>PemPiyasa – Where Your Love Story Begins | Dating App in Sri Lanka</title>
 <meta name="description" content="PemPiyasa is Sri Lanka’s modern dating platform. Meet new people, start real conversations and find meaningful connections. Free for adults 18+." />
-<meta name="keywords" content="Dating app Sri Lanka, Sri Lanka dating app, online dating Sri Lanka, dating site Sri Lanka, Sri Lankan dating website, meet singles Sri Lanka, Sri Lankan singles, dotcomone group, find love Sri Lanka, free dating app Sri Lanka, meet new people Sri Lanka, dating platform Sri Lanka, online dating for Sri Lankan singles, meaningful relationships Sri Lanka, Sinhala dating app, සිංහල Dating App, ශ්‍රී ලංකාවේ Dating App, pempiyasa, pem piyasa" />
+<meta name="keywords" content="Dating app Sri Lanka, Sri Lanka dating app, online dating Sri Lanka, dotcomone group, dating site Sri Lanka, Sri Lankan dating website, meet singles Sri Lanka, Sri Lankan singles, find love Sri Lanka, free dating app Sri Lanka, meet new people Sri Lanka, dating platform Sri Lanka, online dating for Sri Lankan singles, meaningful relationships Sri Lanka, Sinhala dating app, සිංහල Dating App, ශ්‍රී ලංකාවේ Dating App, pempiyasa, pem piyasa" />
 <link rel="canonical" href="https://pempiyasa.sbs/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 <meta name="author" content="UniPOS Technology" />
@@ -26,8 +26,8 @@
 <meta property="og:site_name" content="PemPiyasa" />
 <meta property="og:url" content="https://pempiyasa.sbs/" />
 <meta property="og:title" content="PemPiyasa – Where Your Love Story Begins" />
-<meta property="og:description" content="Sri Lanka’s #1 modern dating and social discovery platform. Meet new people, start real conversations, and find someone who makes every conversation special. 18+ only." />
-<meta property="og:image" content="https://pempiyasa.lk/og-cover.jpg" />
+<meta property="og:description" content="Sri Lanka’s modern dating and social discovery platform. Meet new people, start real conversations, and find someone who makes every conversation special. 18+ only." />
+<meta property="og:image" content="https://pempiyasa.sbs/og-cover.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="PemPiyasa – Where Your Love Story Begins" />
@@ -71,11 +71,11 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://pempiyasa.lk/#website",
-      "url": "https://pempiyasa.lk/",
+      "@id": "https://pempiyasa.sbs/#website",
+      "url": "https://pempiyasa.sbs/",
       "name": "PemPiyasa",
       "alternateName": "Pem Piyasa – Where Your Love Story Begins",
-      "publisher": { "@id": "https://pempiyasa.lk/#organization" },
+      "publisher": { "@id": "https://pempiyasa.sbs/#organization" },
       "inLanguage": ["en", "si"]
     },
     {
@@ -522,7 +522,7 @@ textarea.input{resize:vertical;min-height:92px}
 #view-settings .panel,#view-notifications .panel{max-width:960px}
 
 /* ------------------------------- documents -------------------------------- */
-.doc-view{position:fixed;inset:0;z-index:100;overflow-y:auto;-webkit-overflow-scrolling:touch;
+.doc-view{position:fixed;inset:0;z-index:125;overflow-y:auto;-webkit-overflow-scrolling:touch;
   background:radial-gradient(90% 60% at 50% 0%,rgba(255,45,107,.10),transparent 60%),rgba(9,5,8,.96);
   backdrop-filter:blur(26px);animation:fadeIn .3s var(--ease)}
 .doc-top{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:.85rem;
@@ -573,6 +573,33 @@ textarea.input{resize:vertical;min-height:92px}
 .app-legal p{width:100%;font-size:.72rem;color:#6B5F66;margin:.3rem 0 0}
 
 .mobile-only{display:none}
+
+/* ------------------------------- disclaimer ------------------------------- */
+#disclaimerRoot{position:fixed;inset:0;z-index:115;display:grid;place-items:center;padding:1.2rem;
+  background:rgba(6,3,5,.78);backdrop-filter:blur(22px);animation:fadeIn .28s var(--ease);overflow-y:auto}
+#disclaimerRoot.hidden{display:none}
+.disclaimer{width:min(470px,100%);padding:1.6rem;border-radius:26px;
+  background:linear-gradient(160deg,rgba(28,16,22,.98),rgba(16,9,14,.98));
+  border:1px solid var(--line);box-shadow:0 30px 80px -30px #000,0 0 90px -40px rgba(255,45,107,.55);
+  animation:modalIn .35s var(--ease);margin:auto}
+.disc-head{display:flex;gap:.9rem;align-items:flex-start;margin-bottom:1.1rem}
+.disc-icon{width:44px;height:44px;border-radius:14px;flex:none;display:grid;place-items:center;
+  background:linear-gradient(140deg,rgba(255,45,107,.22),rgba(255,122,69,.14));
+  border:1px solid rgba(255,45,107,.32);color:#FF9EB8}
+.disc-icon svg{width:21px;height:21px}
+.disclaimer h3{font-size:1.12rem;margin:0 0 .25rem;font-weight:600}
+.disc-lead{font-size:.84rem;color:var(--muted);margin:0}
+.disc-list{list-style:none;margin:0 0 1.1rem;padding:0;display:flex;flex-direction:column;gap:.6rem}
+.disc-list li{position:relative;padding-left:1.35rem;font-size:.85rem;line-height:1.55;color:#BEB2B8}
+.disc-list li::before{content:'';position:absolute;left:.15rem;top:.5rem;width:6px;height:6px;border-radius:50%;
+  background:linear-gradient(120deg,#FF2D6B,#FF7A45)}
+.disc-list strong{color:#F3E9ED;font-weight:600}
+.disc-foot{font-size:.76rem;color:#8C8086;line-height:1.7;margin:0 0 1.2rem}
+.disc-foot a{color:#FF9EB8}
+@media (max-width:420px){
+  .disclaimer{padding:1.25rem}
+  .disc-list li{font-size:.82rem}
+}
 
 /* ------------------------------- toast / modal ---------------------------- */
 #toasts{position:fixed;z-index:120;bottom:1.4rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;gap:.5rem;width:min(420px,calc(100% - 2rem));pointer-events:none}
@@ -742,7 +769,7 @@ textarea.input{resize:vertical;min-height:92px}
     <h1 style="font-size:1.6rem;margin:0 0 .5rem">PemPiyasa – Where Your Love Story Begins</h1>
     <p style="color:#BEB2B8">PemPiyasa is a dating and social discovery platform for adults in Sri Lanka. Meet new people, start real conversations and find meaningful connections across the island.</p>
     <p style="color:#BEB2B8">Please enable JavaScript to sign in, browse profiles and start chatting. You must be 18 or older to use PemPiyasa.</p>
-    <p style="color:#8C8086;font-size:.85rem">© 2026 PemPiyasa · All Rights Reserved · <a href="https://pempiyasa.lk/" style="color:#FF9EB8">pempiyasa.lk</a></p>
+    <p style="color:#8C8086;font-size:.85rem">© 2026 PemPiyasa · All Rights Reserved · <a href="https://pempiyasa.sbs/" style="color:#FF9EB8">pempiyasa.sbs</a></p>
   </div>
 </noscript>
 <div id="aurora"><span></span><span></span><span></span></div>
@@ -894,7 +921,7 @@ textarea.input{resize:vertical;min-height:92px}
         <button type="button" data-doc="terms">Terms &amp; Conditions</button><span>·</span>
         <button type="button" data-doc="privacy">Privacy Policy</button>
       </div>
-      <p class="auth-tagline">© 2026 PemPiyasa · All Rights Reserved · <a href="https://pempiyasa.lk/" rel="home">pempiyasa.lk</a></p>
+      <p class="auth-tagline">© 2026 PemPiyasa · All Rights Reserved · <a href="https://pempiyasa.sbs/" rel="home">pempiyasa.sbs</a></p>
     </div>
   </section>
 
@@ -1567,7 +1594,7 @@ textarea.input{resize:vertical;min-height:92px}
 <p>Any dispute arising out of or in connection with these Terms or the platform shall be subject to the exclusive jurisdiction of the courts of Colombo, Sri Lanka.</p>
 
 <h2>16. Contact Us</h2>
-<p>If you have questions about these Terms, contact us at <strong>support@pempiyasa.lk</strong> or through <strong>pempiyasa.lk</strong>.</p>
+<p>If you have questions about these Terms, contact us at <strong>support@pempiyasa.sbs</strong> or through <strong>pempiyasa.sbs</strong>.</p>
 
 <hr>
 <p class="doc-foot">18+ only · © 2026 PemPiyasa. All Rights Reserved.</p>
@@ -1724,7 +1751,7 @@ textarea.input{resize:vertical;min-height:92px}
 <li>Withdraw consent where processing is based on consent.</li>
 <li>Lodge a complaint with a relevant authority.</li>
 </ul>
-<p>You can update most profile information directly inside the platform, and delete your account from the Settings page. For other requests, contact us at <strong>support@pempiyasa.lk</strong>.</p>
+<p>You can update most profile information directly inside the platform, and delete your account from the Settings page. For other requests, contact us at <strong>support@pempiyasa.sbs</strong>.</p>
 
 <h2>11. Children's Privacy</h2>
 <p>PemPiyasa is strictly for adults aged 18 and over.</p>
@@ -1740,13 +1767,41 @@ textarea.input{resize:vertical;min-height:92px}
 <p>Where changes are significant, we will make reasonable efforts to notify you. Continued use of PemPiyasa after an update means you accept the revised policy.</p>
 
 <h2>14. Contact Us</h2>
-<p>If you have questions about this Privacy Policy or how your information is handled, contact us at <strong>support@pempiyasa.lk</strong> or through <strong>pempiyasa.lk</strong>.</p>
+<p>If you have questions about this Privacy Policy or how your information is handled, contact us at <strong>support@pempiyasa.sbs</strong> or through <strong>pempiyasa.sbs</strong>.</p>
 
 <hr>
 <p class="doc-foot">18+ only · © 2026 PemPiyasa. All Rights Reserved.</p>
 </template>
 <div id="toasts"></div>
 <div id="modalRoot" class="hidden"></div>
+
+  <!-- safety disclaimer shown at the start of every chat -->
+  <div id="disclaimerRoot" class="hidden" aria-hidden="true">
+    <div class="disclaimer" role="dialog" aria-modal="true" aria-labelledby="disclaimerTitle">
+      <div class="disc-head">
+        <span class="disc-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg>
+        </span>
+        <div>
+          <h3 id="disclaimerTitle">Before you start chatting</h3>
+          <p class="disc-lead">A quick reminder to keep you safe on PemPiyasa.</p>
+        </div>
+      </div>
+      <ul class="disc-list">
+        <li><strong>18+ only.</strong> PemPiyasa is strictly for adults aged 18 and over.</li>
+        <li><strong>Private, never recorded.</strong> Your chats and video calls are not recorded or stored by us.</li>
+        <li><strong>Never send money.</strong> Do not share bank details, gift cards, passwords or ID documents — report anyone who asks.</li>
+        <li><strong>Meet safely.</strong> Meet in a public place and tell someone where you are going.</li>
+        <li><strong>Report or block</strong> anyone who makes you uncomfortable. Reports are confidential.</li>
+      </ul>
+      <p class="disc-foot">By continuing you agree to our
+        <button type="button" class="doc-link" data-doc="terms">Terms &amp; Conditions</button> and
+        <button type="button" class="doc-link" data-doc="privacy">Privacy Policy</button>.
+        Need help? <a href="mailto:support@pempiyasa.sbs">support@pempiyasa.sbs</a>
+      </p>
+      <button class="btn btn-primary btn-block" id="disclaimerOk" type="button">I understand</button>
+    </div>
+  </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
@@ -1765,7 +1820,7 @@ const CONFIG = {
   TURN: { urls: '', username: '', credential: '' }
 };
 
-const BUILD = '2026-12-16.2';
+const BUILD = '2026-12-16.4';
 const CONFIGURED =
   !/YOUR-PROJECT-REF/.test(CONFIG.SUPABASE_URL) &&
   !/YOUR-SUPABASE-ANON/.test(CONFIG.SUPABASE_ANON_KEY);
@@ -2137,6 +2192,7 @@ $('#resetForm').addEventListener('submit', async e => {
 
 /* -------------------------------- signout ------------------------------- */
 async function signOut() {
+  closeChatDisclaimer();
   try { await setOffline(); } catch (e) {}
   await teardownSession(true);
   stopSearch(true);
@@ -2323,6 +2379,35 @@ $('#savePrefsBtn').onclick = async () => {
   toast('Preferences saved.', 'success');
 };
 
+/* ============================ CHAT DISCLAIMER ============================ */
+function showChatDisclaimer(sessionId) {
+  const root = document.getElementById('disclaimerRoot');
+  if (!root) return;
+  root.dataset.session = sessionId || '';
+  root.classList.remove('hidden');
+  root.setAttribute('aria-hidden', 'false');
+  const ok = document.getElementById('disclaimerOk');
+  if (ok) ok.focus({ preventScroll: true });
+}
+
+function closeChatDisclaimer() {
+  const root = document.getElementById('disclaimerRoot');
+  if (!root || root.classList.contains('hidden')) return;
+  root.classList.add('hidden');
+  root.setAttribute('aria-hidden', 'true');
+  root.dataset.session = '';
+}
+
+function isChatDisclaimerOpen() {
+  const root = document.getElementById('disclaimerRoot');
+  return !!root && !root.classList.contains('hidden');
+}
+
+document.getElementById('disclaimerOk').addEventListener('click', closeChatDisclaimer);
+document.getElementById('disclaimerRoot').addEventListener('click', e => {
+  if (e.target.id === 'disclaimerRoot') closeChatDisclaimer();
+});
+
 /* ============================== DOCUMENTS =============================== */
 const DOC_META = {
   about:   { title: 'About us' },
@@ -2367,11 +2452,7 @@ document.addEventListener('click', e => {
   e.preventDefault();
   openDoc(trigger.dataset.doc);
 });
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') {
-    closeDoc();
-  }
-});
+
 
 /* ============================== NAVIGATION ============================== */
 const VIEW_META = {
@@ -2773,6 +2854,12 @@ async function enterSession(sessionId) {
   subscribeMessages();
   subscribeSessionState();
   startPresenceWatch();
+
+  // safety disclaimer: every time a chat starts (text or video, first match or "Next")
+  const startedId = s.id;
+  setTimeout(() => {
+    if (STATE.session && STATE.session.id === startedId) showChatDisclaimer(startedId);
+  }, 650);
   if (s.mode === 'video') subscribeSignals();
 }
 
@@ -2923,6 +3010,7 @@ async function checkPartnerPresence() {
 }
 
 function endSessionLocally() {
+  closeChatDisclaimer();
   stopPresenceWatch();
   setChatEnabled(false);
   hideTyping();
@@ -3059,6 +3147,7 @@ async function endCurrentChat() {
 }
 
 async function teardownSession(clearUi, reason) {
+  closeChatDisclaimer();
   stopPresenceWatch();
   const had = !!STATE.session;
   if (STATE.session) {
@@ -3745,7 +3834,11 @@ async function loadAdminReports() {
 
 /* ============================== misc UI ================================= */
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') closeModal();
+  if (e.key !== 'Escape') return;
+  // close only the top-most layer: document reader > disclaimer > dialog
+  if (!$('#docView').classList.contains('hidden')) { closeDoc(); return; }
+  if (isChatDisclaimerOpen()) { closeChatDisclaimer(); return; }
+  closeModal();
 });
 document.addEventListener('visibilitychange', () => {
   if (!document.hidden && STATE.user && $('#view-home').classList.contains('on')) refreshOnlineCount();
