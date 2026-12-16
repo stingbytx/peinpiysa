@@ -1,0 +1,9 @@
+# PemPiyasa — https://pempiyasa.sbs
+# Everything is public and crawlable: the app shell, the legal pages and images.
+# (User profiles, chats and video calls live behind authentication and are not
+#  reachable by URL, so there is nothing to disallow.)
+
+User-agent: *
+Allow: /
+
+Sitemap: https://pempiyasa.sbs/sitemap.xml
